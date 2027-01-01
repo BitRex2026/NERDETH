@@ -4950,9 +4950,9 @@
 		)
 		(uuid "e3fea964-2caf-4454-b737-3efcb8388dd1")
 	)
-	(text "JP2 / JP3  =  SPI clock / MOSI source select"
+	(text "JP1 / JP2  =  SPI clock / MOSI source select"
 		(exclude_from_sim no)
-		(at 99.822 101.96 0)
+		(at 99.822 103.886 0)
 		(effects
 			(font
 				(size 1.2 1.2)
@@ -4987,9 +4987,9 @@
 		)
 		(uuid "1e3e8296-200b-4816-91fc-e947dc079e40")
 	)
-	(text "JP3  1-2  =  MOSI from GPIO3   (NerdAxe Gaia)"
+	(text "JP2  1-2  =  MOSI from GPIO3   (NerdAxe Gaia)"
 		(exclude_from_sim no)
-		(at 99.822 119.96 0)
+		(at 100.076 157.226 0)
 		(effects
 			(font
 				(size 1 1)
@@ -5000,7 +5000,7 @@
 	)
 	(text "NOTE  OCTAXE Gamma rev3.4+ multiplexes GPIO2 / GPIO12 with the TMP451 I2C bus."
 		(exclude_from_sim no)
-		(at 100 148 0)
+		(at 95.758 144.272 0)
 		(effects
 			(font
 				(size 1 1)
@@ -5046,17 +5046,6 @@
 		)
 		(uuid "2d7205fc-cd4c-4839-946f-e3ae529a8eb3")
 	)
-	(text "J1.12 (+5V) feeds L1 -> U2.  J1.1 (+3V3_HOST) is NOT used: the board makes its own 3V3."
-		(exclude_from_sim no)
-		(at 83.82 159.512 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "33f6b494-597f-4b23-aa0c-b160433788e0")
-	)
 	(text "Keep the chassis keep-out under J3 free of copper on every layer."
 		(exclude_from_sim no)
 		(at 320 203 0)
@@ -5091,17 +5080,6 @@
 			(justify left)
 		)
 		(uuid "3f10885d-b247-4400-b169-67ee9108da2a")
-	)
-	(text "J2.1/2/10/11 = GND return.  J2.12 (+3V3_HOST) left open on purpose."
-		(exclude_from_sim no)
-		(at 90.932 171.196 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "439ea7ab-9e86-4fec-88c0-ad4633db2139")
 	)
 	(text "R6 must be 12.4k 1% (bias current reference).  A 5% part breaks the PHY eye margin."
 		(exclude_from_sim no)
@@ -5151,7 +5129,7 @@
 	)
 	(text "      On those revisions use the Gaia jumper position instead."
 		(exclude_from_sim no)
-		(at 100 152.5 0)
+		(at 91.186 147.828 0)
 		(effects
 			(font
 				(size 1 1)
@@ -5171,7 +5149,7 @@
 		)
 		(uuid "5ea89824-07ae-4abf-8eec-cdc1b8e816f8")
 	)
-	(text "JP2  2-3  =  SCLK from GPIO10  (NerdAxe Gaia)"
+	(text "JP1  2-3  =  SCLK from GPIO10  (NerdAxe Gaia)"
 		(exclude_from_sim no)
 		(at 99.822 113.46 0)
 		(effects
@@ -5228,7 +5206,7 @@
 		)
 		(uuid "7fe8252f-6f1c-4204-9285-026943b7f7df")
 	)
-	(text "JP2  1-2  =  SCLK from GPIO2   (NerdQAxe++ / NerdOCTAXE)"
+	(text "JP1  1-2  =  SCLK from GPIO2   (NerdQAxe++ / NerdOCTAXE)"
 		(exclude_from_sim no)
 		(at 99.822 108.96 0)
 		(effects
@@ -5265,7 +5243,7 @@
 	)
 	(text "Never fit both links on one jumper: it would short two GPIOs."
 		(exclude_from_sim no)
-		(at 100 136 0)
+		(at 95.758 139.7 0)
 		(effects
 			(font
 				(size 1 1)
@@ -5296,9 +5274,9 @@
 		)
 		(uuid "a987bc14-d442-422b-bc35-b8de6e38d81b")
 	)
-	(text "JP3  2-3  =  MOSI from GPIO12  (NerdQAxe++ / NerdOCTAXE)"
+	(text "JP2  2-3  =  MOSI from GPIO12  (NerdQAxe++ / NerdOCTAXE)"
 		(exclude_from_sim no)
-		(at 99.822 124.46 0)
+		(at 100.076 161.726 0)
 		(effects
 			(font
 				(size 1 1)
@@ -5715,7 +5693,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 127) (xy 139.7 127)
+			(xy 134.62 121.92) (xy 139.7 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6205,7 +6183,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 165.1) (xy 139.7 165.1)
+			(xy 134.62 168.91) (xy 139.7 168.91)
 		)
 		(stroke
 			(width 0)
@@ -6225,7 +6203,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 129.54) (xy 139.7 129.54)
+			(xy 134.62 124.46) (xy 139.7 124.46)
 		)
 		(stroke
 			(width 0)
@@ -6645,7 +6623,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 132.08) (xy 139.7 132.08)
+			(xy 134.62 127) (xy 139.7 127)
 		)
 		(stroke
 			(width 0)
@@ -7145,7 +7123,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 162.56) (xy 139.7 162.56)
+			(xy 134.62 166.37) (xy 139.7 166.37)
 		)
 		(stroke
 			(width 0)
@@ -7295,7 +7273,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 167.64) (xy 139.7 167.64)
+			(xy 134.62 171.45) (xy 139.7 171.45)
 		)
 		(stroke
 			(width 0)
@@ -7655,7 +7633,7 @@
 	)
 	(global_label "GPIO2"
 		(shape bidirectional)
-		(at 139.7 132.08 0)
+		(at 139.7 127 0)
 		(effects
 			(font
 				(size 1 1)
@@ -7664,7 +7642,7 @@
 		)
 		(uuid "16b2ff98-4e49-42c9-87b8-17699c01f66b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 132.08 0)
+			(at 139.7 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7809,7 +7787,7 @@
 	)
 	(global_label "GPIO12"
 		(shape bidirectional)
-		(at 139.7 162.56 0)
+		(at 139.7 166.37 0)
 		(effects
 			(font
 				(size 1 1)
@@ -7818,7 +7796,7 @@
 		)
 		(uuid "29b732b1-5329-431f-a602-514074649c0c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 162.56 0)
+			(at 139.7 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8161,7 +8139,7 @@
 	)
 	(global_label "GPIO3"
 		(shape bidirectional)
-		(at 139.7 167.64 0)
+		(at 139.7 171.45 0)
 		(effects
 			(font
 				(size 1 1)
@@ -8170,7 +8148,7 @@
 		)
 		(uuid "3f4e2fb7-6358-4d90-b7e6-50a9a7bf73f7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 167.64 0)
+			(at 139.7 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8667,7 +8645,7 @@
 	)
 	(global_label "SPI_SCLK"
 		(shape bidirectional)
-		(at 139.7 129.54 0)
+		(at 139.7 124.46 0)
 		(effects
 			(font
 				(size 1 1)
@@ -8676,7 +8654,7 @@
 		)
 		(uuid "64cc54b3-79e1-430a-88da-02d3f9c119e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 129.54 0)
+			(at 139.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9833,7 +9811,7 @@
 	)
 	(global_label "GPIO10"
 		(shape bidirectional)
-		(at 139.7 127 0)
+		(at 139.7 121.92 0)
 		(effects
 			(font
 				(size 1 1)
@@ -9842,7 +9820,7 @@
 		)
 		(uuid "be5f06c3-2883-4a7f-b65c-808b83241407")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 127 0)
+			(at 139.7 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10559,7 +10537,7 @@
 	)
 	(global_label "SPI_MOSI"
 		(shape bidirectional)
-		(at 139.7 165.1 0)
+		(at 139.7 168.91 0)
 		(effects
 			(font
 				(size 1 1)
@@ -10568,7 +10546,7 @@
 		)
 		(uuid "f4b29a34-642d-47d9-98e7-586bc2c3116c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 165.1 0)
+			(at 139.7 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11949,7 +11927,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54e47f03-d644-4251-ac03-b739719a7b06")
-		(property "Reference" "S1"
+		(property "Reference" "H1"
 			(at 52.07 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12077,7 +12055,7 @@
 		(instances
 			(project "NERDETH"
 				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
-					(reference "S1")
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -12943,7 +12921,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a3849e8-8c73-4b94-a0c1-3c3369d82ba2")
-		(property "Reference" "H1"
+		(property "Reference" "S1"
 			(at 52.07 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13071,7 +13049,7 @@
 		(instances
 			(project "NERDETH"
 				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
-					(reference "H1")
+					(reference "S1")
 					(unit 1)
 				)
 			)
@@ -13395,7 +13373,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 129.54 165.1 180)
+		(at 129.54 168.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13405,7 +13383,7 @@
 		(dnp no)
 		(uuid "9af119c3-3422-4a34-91c2-799c4a38bf6d")
 		(property "Reference" "JP2"
-			(at 125.524 162.66 0)
+			(at 125.524 166.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13415,7 +13393,7 @@
 			)
 		)
 		(property "Value" "PinHeader_1x03"
-			(at 129.54 166.7 0)
+			(at 129.54 170.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13426,7 +13404,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 129.54 165.1 0)
+			(at 129.54 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13437,7 +13415,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 129.54 165.1 0)
+			(at 129.54 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13448,7 +13426,7 @@
 			)
 		)
 		(property "Description" "~"
-			(at 129.54 165.1 0)
+			(at 129.54 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14537,7 +14515,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 129.54 129.54 180)
+		(at 129.54 124.46 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14547,7 +14525,7 @@
 		(dnp no)
 		(uuid "ec520b1f-5dc7-4b74-9a04-51c30037bcde")
 		(property "Reference" "JP1"
-			(at 125.27 127.048 0)
+			(at 125.27 121.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14557,7 +14535,7 @@
 			)
 		)
 		(property "Value" "PinHeader_1x03"
-			(at 129.54 131.14 0)
+			(at 129.54 126.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14568,7 +14546,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 129.54 129.54 0)
+			(at 129.54 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14579,7 +14557,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 129.54 129.54 0)
+			(at 129.54 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14590,7 +14568,7 @@
 			)
 		)
 		(property "Description" "~"
-			(at 129.54 129.54 0)
+			(at 129.54 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

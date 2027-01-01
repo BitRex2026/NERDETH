@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\Users\\ShamRe\\Desktop\\NERDETH_project\\release\\NERDETH.kicad_sch")
-		(date "2027-01-01T09:31:43")
+		(source "C:\\Users\\ShamRe\\Desktop\\NERDETH\\NERDETH.kicad_sch")
+		(date "2027-01-01T10:42:35")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -1312,7 +1312,7 @@
 			)
 			(libsource
 				(lib "New_Library")
-				(part "Pin_Header_T_Disply_S3")
+				(part "Pin_Socket_T_Disply_S3")
 				(description "")
 			)
 			(property
@@ -1327,7 +1327,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "8a3849e8-8c73-4b94-a0c1-3c3369d82ba2")
+			(tstamps "54e47f03-d644-4251-ac03-b739719a7b06")
 			(units
 				(unit
 					(name "A")
@@ -2515,7 +2515,7 @@
 			)
 			(libsource
 				(lib "New_Library")
-				(part "Pin_Socket_T_Disply_S3")
+				(part "Pin_Header_T_Disply_S3")
 				(description "")
 			)
 			(property
@@ -2530,7 +2530,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "54e47f03-d644-4251-ac03-b739719a7b06")
+			(tstamps "8a3849e8-8c73-4b94-a0c1-3c3369d82ba2")
 			(units
 				(unit
 					(name "A")
