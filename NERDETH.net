@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\ShamRe\\Desktop\\NERDETH\\NERDETH.kicad_sch")
-		(date "2027-01-01T10:42:35")
+		(date "2027-01-01T14:11:53")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -1752,148 +1752,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4870bef1-e164-4ca6-bc08-75c137a7c75c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "PWRFLAG_P3V3D01")
-			(value "PWR_FLAG")
-			(datasheet "~")
-			(description "~")
-			(fields
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet") "~")
-				(field
-					(name "Description") "~")
-			)
-			(libsource
-				(lib "power")
-				(part "PWR_FLAG")
-				(description "Special symbol for telling ERC where power comes from")
-			)
-			(property
-				(name "Sheetname")
-				(value "NERDETH")
-			)
-			(property
-				(name "Sheetfile")
-				(value "NERDETH.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "flag power")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "b29e4893-b854-4fda-b74a-d4aac686fdf6")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "PWRFLAG_P5V01")
-			(value "PWR_FLAG")
-			(datasheet "~")
-			(description "~")
-			(fields
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet") "~")
-				(field
-					(name "Description") "~")
-			)
-			(libsource
-				(lib "power")
-				(part "PWR_FLAG")
-				(description "Special symbol for telling ERC where power comes from")
-			)
-			(property
-				(name "Sheetname")
-				(value "NERDETH")
-			)
-			(property
-				(name "Sheetfile")
-				(value "NERDETH.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "flag power")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "ff2ab2a0-8b72-42f4-b297-89daafcc001a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "PWRFLAG_P5V_REG01")
-			(value "PWR_FLAG")
-			(datasheet "~")
-			(description "~")
-			(fields
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet") "~")
-				(field
-					(name "Description") "~")
-			)
-			(libsource
-				(lib "power")
-				(part "PWR_FLAG")
-				(description "Special symbol for telling ERC where power comes from")
-			)
-			(property
-				(name "Sheetname")
-				(value "NERDETH")
-			)
-			(property
-				(name "Sheetfile")
-				(value "NERDETH.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "flag power")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "77c6c51d-3180-4bdd-8658-f3db4373edf4")
+			(tstamps "88860d17-c7c1-4035-99cf-4732d2196e39")
 			(units
 				(unit
 					(name "A")
@@ -2613,22 +2472,22 @@
 		)
 		(comp
 			(ref "U1")
-			(value "AMS1117-3.3")
-			(footprint "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
-			(datasheet "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
-			(description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+			(value "AP2125K-3.3")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(datasheet "https://www.diodes.com/assets/Datasheets/AP2127.pdf")
+			(description "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
-					(name "Datasheet") "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
+					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP2127.pdf")
 				(field
-					(name "Description") "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+					(name "Description") "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
 			)
 			(libsource
-				(lib "")
-				(part "AMS1117-3.3_1")
-				(description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+				(lib "New_Library")
+				(part "AP2125K-3.3")
+				(description "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
 			)
 			(property
 				(name "Sheetname")
@@ -2644,25 +2503,31 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SOT?223*TabPin2*")
+				(value "SOT?23?5*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "29cec806-2c36-4afe-b6cb-579b20caf388")
+			(tstamps "7b1b68ca-7475-4a66-96d0-d2aeed6b4048")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "3")
-						)
-						(pin
 							(num "1")
 						)
 						(pin
+							(num "3")
+						)
+						(pin
 							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
 						)
 					)
 				)
@@ -2924,44 +2789,6 @@
 	(groups)
 	(variants)
 	(libparts
-		(libpart
-			(lib "")
-			(part "AMS1117-3.3_1")
-			(description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
-			(docs "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
-			(footprints
-				(fp "SOT?223*TabPin2*")
-			)
-			(fields
-				(field
-					(name "Reference") "U")
-				(field
-					(name "Value") "AMS1117-3.3")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
-				(field
-					(name "Datasheet") "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
-				(field
-					(name "Description") "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "GND")
-					(type "power_in")
-				)
-				(pin
-					(num "2")
-					(name "VO")
-					(type "power_out")
-				)
-				(pin
-					(num "3")
-					(name "VI")
-					(type "power_in")
-				)
-			)
-		)
 		(libpart
 			(lib "Connector")
 			(part "RJ45_Hanrun_HR911105A_Horizontal")
@@ -3506,6 +3333,54 @@
 		)
 		(libpart
 			(lib "New_Library")
+			(part "AP2125K-3.3")
+			(description "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
+			(docs "https://www.diodes.com/assets/Datasheets/AP2127.pdf")
+			(footprints
+				(fp "SOT?23?5*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "AP2125K-3.3")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP2127.pdf")
+				(field
+					(name "Description") "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "5")
+					(name "VOUT")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "New_Library")
 			(part "Pin_Header_T_Disply_S3")
 			(fields
 				(field
@@ -3981,11 +3856,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "PWRFLAG_P3V3D01")
-				(pin "1")
-				(pintype "power_out")
-			)
-			(node
 				(ref "R1")
 				(pin "2")
 				(pintype "passive")
@@ -3997,8 +3867,8 @@
 			)
 			(node
 				(ref "U1")
-				(pin "2")
-				(pinfunction "VO_2")
+				(pin "5")
+				(pinfunction "VOUT_5")
 				(pintype "power_out")
 			)
 			(node
@@ -4058,11 +3928,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "PWRFLAG_P5V01")
-				(pin "1")
-				(pintype "power_out")
-			)
-			(node
 				(ref "S1")
 				(pin "12")
 				(pinfunction "5V_12")
@@ -4089,15 +3954,16 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "PWRFLAG_P5V_REG01")
+				(ref "U1")
 				(pin "1")
-				(pintype "power_out")
+				(pinfunction "VIN_1")
+				(pintype "power_in")
 			)
 			(node
 				(ref "U1")
 				(pin "3")
-				(pinfunction "VI_3")
-				(pintype "power_in")
+				(pinfunction "EN_3")
+				(pintype "input")
 			)
 		)
 		(net
@@ -4467,8 +4333,8 @@
 			)
 			(node
 				(ref "U1")
-				(pin "1")
-				(pinfunction "GND_1")
+				(pin "2")
+				(pinfunction "GND_2")
 				(pintype "power_in")
 			)
 			(node
@@ -5116,6 +4982,17 @@
 		)
 		(net
 			(code "49")
+			(name "unconnected-(U1-NC-Pad4)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "50")
 			(name "unconnected-(U2-DNC-Pad7)")
 			(class "Default")
 			(node
@@ -5126,7 +5003,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "51")
 			(name "unconnected-(U2-DUPLED-Pad26)")
 			(class "Default")
 			(node
@@ -5137,7 +5014,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "unconnected-(U2-NC-Pad12)")
 			(class "Default")
 			(node
@@ -5148,7 +5025,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "unconnected-(U2-NC-Pad13)")
 			(class "Default")
 			(node
@@ -5159,7 +5036,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "unconnected-(U2-NC-Pad46)")
 			(class "Default")
 			(node
@@ -5170,7 +5047,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "unconnected-(U2-NC-Pad47)")
 			(class "Default")
 			(node
@@ -5181,7 +5058,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "unconnected-(U2-PMODE0-Pad45)")
 			(class "Default")
 			(node
@@ -5192,7 +5069,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "unconnected-(U2-PMODE1-Pad44)")
 			(class "Default")
 			(node
@@ -5203,7 +5080,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "unconnected-(U2-PMODE2-Pad43)")
 			(class "Default")
 			(node
@@ -5214,7 +5091,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "unconnected-(U2-SPDLED-Pad24)")
 			(class "Default")
 			(node
@@ -5225,7 +5102,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "unconnected-(U2-VBG-Pad18)")
 			(class "Default")
 			(node
@@ -5236,7 +5113,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "unconnected-(U2-~{INT}-Pad36)")
 			(class "Default")
 			(node

@@ -14,159 +14,6 @@
 		(comment 3 "JP2/JP3 select the SPI clock / MOSI source per host revision")
 	)
 	(lib_symbols
-		(symbol "AMS1117-3.3_1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -3.81 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "AMS1117-3.3"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-				(at 2.54 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "linear regulator ldo fixed positive"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?223*TabPin2*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "AMS1117-3.3_1_0_1"
-				(rectangle
-					(start -5.08 -5.08)
-					(end 5.08 1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "AMS1117-3.3_1_1_1"
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "VO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "VI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "AP1117-15"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3740,6 +3587,200 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "New_Library:AP2125K-3.3"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.08 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AP2125K-3.3"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2127.pdf"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AP2125K-3.3_0_1"
+				(rectangle
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AP2125K-3.3_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "New_Library:Pin_Header_T_Disply_S3"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4950,6 +4991,17 @@
 		)
 		(uuid "e3fea964-2caf-4454-b737-3efcb8388dd1")
 	)
+	(text "+5 V from host header -> L1 EMI ferrite -> +5V_REG -> U1 AP2125K-3.3TRG1 (SOT-23-5) -> +3V3D -> L2 -> +3V3A (W5500 analog)"
+		(exclude_from_sim no)
+		(at 13.462 17.018 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "02a9af53-9ae6-4856-a9dc-9549fbb826e3")
+	)
 	(text "JP1 / JP2  =  SPI clock / MOSI source select"
 		(exclude_from_sim no)
 		(at 99.822 103.886 0)
@@ -5116,7 +5168,7 @@
 	)
 	(text "A  POWER INPUT & 3V3 REGULATION"
 		(exclude_from_sim no)
-		(at 12 13.2 0)
+		(at 13.97 14.478 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -5137,17 +5189,6 @@
 			(justify left)
 		)
 		(uuid "578a46cf-6c91-440a-b0ae-29e63988df61")
-	)
-	(text "5 V from host header -> L1 EMI ferrite -> U2 AMS1117-3.3 -> +3V3D -> L2 -> +3V3A (W5500 analog)"
-		(exclude_from_sim no)
-		(at 12 16 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "5ea89824-07ae-4abf-8eec-cdc1b8e816f8")
 	)
 	(text "JP1  2-3  =  SCLK from GPIO10  (NerdAxe Gaia)"
 		(exclude_from_sim no)
@@ -5173,7 +5214,7 @@
 	)
 	(text "SPI slave + hardwired TCP/IP.  25 MHz crystal, RC reset, 1.2 V / TOCAP / EXRES1 analog pins."
 		(exclude_from_sim no)
-		(at 174 16 0)
+		(at 173.99 18.796 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -5219,7 +5260,7 @@
 	)
 	(text "C  W5500 ETHERNET CONTROLLER"
 		(exclude_from_sim no)
-		(at 174 13.2 0)
+		(at 173.736 15.748 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -5287,7 +5328,7 @@
 	)
 	(text "D  ETHERNET AFE & RJ45"
 		(exclude_from_sim no)
-		(at 314 13.2 0)
+		(at 314.198 16.002 0)
 		(effects
 			(font
 				(size 1.8 1.8)
@@ -5346,7 +5387,7 @@
 	)
 	(text "HanRun HR911105A integrated magnetics; WIZnet reference network"
 		(exclude_from_sim no)
-		(at 314 16 0)
+		(at 314.198 19.05 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -5450,6 +5491,12 @@
 		(uuid "1c021b9e-de87-47ac-b9e3-b37295358a7c")
 	)
 	(junction
+		(at 40.64 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "279c68fe-7550-4ef4-8a58-34f783e44dce")
+	)
+	(junction
 		(at 209.55 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5474,6 +5521,12 @@
 		(uuid "5341e852-7d00-469e-890c-a65635f2ffaf")
 	)
 	(junction
+		(at 115.57 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5636c868-b08a-45d4-95d2-90913d4964f1")
+	)
+	(junction
 		(at 68.58 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5492,6 +5545,12 @@
 		(uuid "c094387c-74bb-4e01-b04b-77ce8e13cb84")
 	)
 	(junction
+		(at 40.64 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d160e6a8-d93b-4fe9-8f85-c49f792692fc")
+	)
+	(junction
 		(at 45.72 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5502,6 +5561,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dffe3500-f2c3-448b-927a-3cebb05da361")
+	)
+	(junction
+		(at 21.59 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2f6b7cb-72de-4d11-9332-a145f05ce6fb")
 	)
 	(junction
 		(at 40.64 30.48)
@@ -5653,6 +5718,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 41.91) (xy 40.64 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b0bfff-2beb-4f9d-b195-fd271192d467")
+	)
+	(wire
+		(pts
 			(xy 265.43 208.28) (xy 265.43 213.36)
 		)
 		(stroke
@@ -5730,16 +5805,6 @@
 			(type default)
 		)
 		(uuid "0ae1fbf0-bee7-4260-a79e-b32886000de8")
-	)
-	(wire
-		(pts
-			(xy 374.65 240.03) (xy 374.65 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e4daa62-af2d-4d94-946a-462c85b034be")
 	)
 	(wire
 		(pts
@@ -5833,16 +5898,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 69.85) (xy 50.8 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1eeea9cc-f9f4-4b42-9274-26368707f625")
-	)
-	(wire
-		(pts
 			(xy 195.58 255.27) (xy 195.58 257.81)
 		)
 		(stroke
@@ -5883,6 +5938,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 26.67) (xy 21.59 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "240f7a9d-19ea-42ed-a634-a5bd6b8aac8e")
+	)
+	(wire
+		(pts
 			(xy 251.46 153.67) (xy 251.46 160.02)
 		)
 		(stroke
@@ -5910,6 +5975,16 @@
 			(type default)
 		)
 		(uuid "28d0aab2-f292-4b82-a696-185218efffa0")
+	)
+	(wire
+		(pts
+			(xy 40.64 41.91) (xy 40.64 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a1c1b45-b92a-4ca7-b10d-5cff58894464")
 	)
 	(wire
 		(pts
@@ -6193,13 +6268,23 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 69.85) (xy 29.21 69.85)
+			(xy 374.65 240.03) (xy 374.65 243.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4aa791bc-a43d-412b-89d1-b2926d8bd9f9")
+		(uuid "4aa722e0-6528-42d3-81f1-3d2153276c26")
+	)
+	(wire
+		(pts
+			(xy 40.64 33.02) (xy 41.91 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50156bcf-9563-4cfe-8c5f-5cc2d860caa8")
 	)
 	(wire
 		(pts
@@ -6313,26 +6398,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 69.85) (xy 74.93 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5decf8bf-5035-4d08-8e5e-9df472d3521c")
-	)
-	(wire
-		(pts
-			(xy 369.57 240.03) (xy 369.57 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5eed215f-1c6b-4127-a722-29f13fc30aa6")
-	)
-	(wire
-		(pts
 			(xy 58.42 133.35) (xy 69.85 133.35)
 		)
 		(stroke
@@ -6350,6 +6415,16 @@
 			(type default)
 		)
 		(uuid "6126793f-bebe-4ca0-83dd-82691c14057c")
+	)
+	(wire
+		(pts
+			(xy 57.15 30.48) (xy 63.5 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6131d514-b6f9-430f-884d-86a59d1f11bb")
 	)
 	(wire
 		(pts
@@ -6453,6 +6528,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 30.48) (xy 119.38 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bf92e22-a3b0-4ecc-a009-db324f73077c")
+	)
+	(wire
+		(pts
 			(xy 119.38 49.53) (xy 125.73 49.53)
 		)
 		(stroke
@@ -6523,6 +6608,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 40.64) (xy 49.53 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "757333fd-a88f-4c89-9afe-c773cdafa42e")
+	)
+	(wire
+		(pts
 			(xy 276.86 180.34) (xy 276.86 184.15)
 		)
 		(stroke
@@ -6533,17 +6628,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 69.85) (xy 96.52 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76e45516-80f2-4fac-bac2-3429eaa2d614")
-	)
-	(wire
-		(pts
-			(xy 110.49 30.48) (xy 119.38 30.48)
+			(xy 110.49 30.48) (xy 115.57 30.48)
 		)
 		(stroke
 			(width 0)
@@ -6660,6 +6745,16 @@
 			(type default)
 		)
 		(uuid "868aca14-cac2-44f2-a82b-30566520de05")
+	)
+	(wire
+		(pts
+			(xy 115.57 26.67) (xy 115.57 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86d8ca63-c0c7-4d49-82bc-e97f85ba373b")
 	)
 	(wire
 		(pts
@@ -6803,6 +6898,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 33.02) (xy 40.64 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ce10809-94c0-4e33-a0d3-c73c6d194db0")
+	)
+	(wire
+		(pts
 			(xy 248.92 181.61) (xy 248.92 185.42)
 		)
 		(stroke
@@ -6820,16 +6925,6 @@
 			(type default)
 		)
 		(uuid "a2124758-cafc-4eaa-96fb-f281df3b0bfa")
-	)
-	(wire
-		(pts
-			(xy 49.53 38.1) (xy 49.53 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3928457-9163-41fb-ba90-d6ee606df80b")
 	)
 	(wire
 		(pts
@@ -7103,7 +7198,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 30.48) (xy 40.64 49.53)
+			(xy 40.64 30.48) (xy 40.64 33.02)
 		)
 		(stroke
 			(width 0)
@@ -7133,7 +7228,7 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 30.48) (xy 25.4 30.48)
+			(xy 19.05 30.48) (xy 21.59 30.48)
 		)
 		(stroke
 			(width 0)
@@ -7203,6 +7298,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 240.03) (xy 369.57 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c22223-9f7e-456c-ac45-c29dc736c5ec")
+	)
+	(wire
+		(pts
 			(xy 44.45 156.21) (xy 45.72 156.21)
 		)
 		(stroke
@@ -7233,6 +7338,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 30.48) (xy 25.4 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e68bb8f6-16b7-41c9-86f4-c478b18dfea9")
+	)
+	(wire
+		(pts
 			(xy 269.24 100.33) (xy 275.59 100.33)
 		)
 		(stroke
@@ -7240,16 +7355,6 @@
 			(type default)
 		)
 		(uuid "e741455c-17ad-4d23-b537-638b422ef240")
-	)
-	(wire
-		(pts
-			(xy 57.15 30.48) (xy 63.5 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e76c829d-670f-4774-ab14-6e438ed9ca68")
 	)
 	(wire
 		(pts
@@ -8115,28 +8220,6 @@
 			)
 		)
 	)
-	(global_label "+5V_REG"
-		(shape bidirectional)
-		(at 44.45 69.85 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "3ea4eb1b-4a9e-4ac6-84c7-b5722b03acfa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.45 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "GPIO3"
 		(shape bidirectional)
 		(at 139.7 171.45 0)
@@ -8567,28 +8650,6 @@
 		(uuid "5fdb4303-c280-48b8-8b3a-31decc687238")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 232.41 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+3V3D"
-		(shape bidirectional)
-		(at 68.58 69.85 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "5fe0c3fa-55de-480b-9f65-3c23b5b2cf94")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 68.58 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9051,28 +9112,6 @@
 		(uuid "86397e39-09b2-4914-9754-cb70a7f914a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 44.45 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+3V3A"
-		(shape bidirectional)
-		(at 90.17 69.85 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "87ba2ee7-8287-4544-97da-61cc65e75c32")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.17 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9767,7 +9806,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 49.53 40.64 270)
+		(at 49.53 41.91 270)
 		(effects
 			(font
 				(size 1 1)
@@ -9776,7 +9815,7 @@
 		)
 		(uuid "bca9a40c-c944-449e-a0bd-4b48ed4dc21b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.53 40.64 0)
+			(at 49.53 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9931,28 +9970,6 @@
 		(uuid "c2be35dc-ce72-40cb-b752-9ecf1950850f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 232.41 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "+5V"
-		(shape bidirectional)
-		(at 22.86 69.85 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "c3e8b5b7-e66b-4c01-8b58-0b12ad8023dc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11037,6 +11054,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 21.59 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d5cf3e4-88b7-4f3b-8754-724eabc6ffe5")
+		(property "Reference" "PWRFLAG_P5V01"
+			(at 21.56 23.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 21.59 28.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 21.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "~"
+			(at 21.59 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33c6ba72-b069-4887-9e70-54ca059e2857")
+		)
+		(instances
+			(project "NERDETH"
+				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
+					(reference "PWRFLAG_P5V01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:FerriteBead_Small")
 		(at 27.94 30.48 90)
 		(unit 1)
@@ -11190,90 +11284,6 @@
 			(project "NERDETH"
 				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "AMS1117-3.3_1")
-		(lib_id "Regulator_Linear:AMS1117-3.3")
-		(at 49.53 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "29cec806-2c36-4afe-b6cb-579b20caf388")
-		(property "Reference" "U1"
-			(at 49.53 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AMS1117-3.3"
-			(at 49.53 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 49.53 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-			(at 52.07 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
-			(at 49.53 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fce125e4-136b-482e-ac59-b8d7d1cff735")
-		)
-		(pin "3"
-			(uuid "9366297b-8dbc-4d1d-a7fd-ceb8766ec197")
-		)
-		(pin "1"
-			(uuid "27855733-faa9-4534-86e8-e39015dc0eb5")
-		)
-		(instances
-			(project "NERDETH"
-				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
-					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -11523,6 +11533,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 29.21 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ba0263c-28b0-458b-a4d3-6a3d25294b1c")
+		(property "Reference" "PWRFLAG_P5V_REG01"
+			(at 29.21 38.354 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 29.21 43.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 29.21 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "~"
+			(at 29.21 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea1497e2-fd5c-4964-b78c-edfc9650f955")
+		)
+		(instances
+			(project "NERDETH"
+				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
+					(reference "PWRFLAG_P5V_REG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 223.52 250.19 0)
 		(unit 1)
@@ -11596,83 +11683,6 @@
 			(project "NERDETH"
 				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
 					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 96.52 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4870bef1-e164-4ca6-bc08-75c137a7c75c")
-		(property "Reference" "PWRFLAG_P3V3A01"
-			(at 96.266 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 96.52 71.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 96.52 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "~"
-			(at 96.52 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b3ab6bc-e9ca-4732-ac01-a0c726348529")
-		)
-		(instances
-			(project "NERDETH"
-				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
-					(reference "PWRFLAG_P3V3A01")
 					(unit 1)
 				)
 			)
@@ -12675,8 +12685,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 50.8 69.85 0)
+		(lib_id "New_Library:AP2125K-3.3")
+		(at 49.53 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12684,9 +12694,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "77c6c51d-3180-4bdd-8658-f3db4373edf4")
-		(property "Reference" "PWRFLAG_P5V_REG01"
-			(at 50.8 66.294 0)
+		(fields_autoplaced yes)
+		(uuid "7b1b68ca-7475-4a66-96d0-d2aeed6b4048")
+		(property "Reference" "U1"
+			(at 49.53 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12695,8 +12706,18 @@
 				)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 50.8 71.45 0)
+		(property "Value" "AP2125K-3.3"
+			(at 49.53 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 49.53 24.765 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12706,8 +12727,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 50.8 69.85 0)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2127.pdf"
+			(at 49.53 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12717,8 +12738,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 50.8 69.85 0)
+		(property "Description" "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5"
+			(at 49.53 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12728,24 +12749,25 @@
 				)
 			)
 		)
-		(property "Description" "~"
-			(at 50.8 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "2"
+			(uuid "0b7ee469-6c61-4116-9f6a-eb70af412263")
+		)
+		(pin "3"
+			(uuid "1c9433ef-5312-42c3-a92f-d5aaa5b8274c")
 		)
 		(pin "1"
-			(uuid "ce2381b7-59e9-45a3-b194-d2e5b7dba14b")
+			(uuid "65d59f89-9d81-4845-8518-ecd53360c8ca")
+		)
+		(pin "4"
+			(uuid "1c7a6be6-603e-4cde-ac6b-6d1ca362ecd6")
+		)
+		(pin "5"
+			(uuid "36cc34e6-92ca-40f0-841b-caf7f68545a3")
 		)
 		(instances
 			(project "NERDETH"
 				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
-					(reference "PWRFLAG_P5V_REG01")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -12904,6 +12926,83 @@
 			(project "NERDETH"
 				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
 					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 115.57 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88860d17-c7c1-4035-99cf-4732d2196e39")
+		(property "Reference" "PWRFLAG_P3V3A01"
+			(at 115.316 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 115.57 28.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 115.57 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "~"
+			(at 115.57 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "634ebc6d-a0cd-4731-af02-744f1470b59b")
+		)
+		(instances
+			(project "NERDETH"
+				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
+					(reference "PWRFLAG_P3V3A01")
 					(unit 1)
 				)
 			)
@@ -13686,83 +13785,6 @@
 			(project "NERDETH"
 				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
 					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 74.93 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b29e4893-b854-4fda-b74a-d4aac686fdf6")
-		(property "Reference" "PWRFLAG_P3V3D01"
-			(at 75 66.144 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 74.93 71.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 74.93 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "~"
-			(at 74.93 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a949514f-d162-45e9-a313-1db019998a2e")
-		)
-		(instances
-			(project "NERDETH"
-				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
-					(reference "PWRFLAG_P3V3D01")
 					(unit 1)
 				)
 			)
@@ -14828,83 +14850,6 @@
 			(project "NERDETH"
 				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
 					(reference "C19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 29.21 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ff2ab2a0-8b72-42f4-b297-89daafcc001a")
-		(property "Reference" "PWRFLAG_P5V01"
-			(at 29.18 66.398 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 29.21 71.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 29.21 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 29.21 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "~"
-			(at 29.21 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8bd9949a-2bdd-4830-9113-3f9386bf96a7")
-		)
-		(instances
-			(project "NERDETH"
-				(path "/26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
-					(reference "PWRFLAG_P5V01")
 					(unit 1)
 				)
 			)
