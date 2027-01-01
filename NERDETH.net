@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\Users\\ShamRe\\Desktop\\NERDETH\\NERDETH.kicad_sch")
-		(date "2027-01-01T14:11:53")
+		(source "E:\\NERD\\001-ESP32-SPI\\NERDETH\\NERDETH.kicad_sch")
+		(date "2027-01-01T15:37:51")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -2472,15 +2472,15 @@
 		)
 		(comp
 			(ref "U1")
-			(value "AP2125K-3.3")
+			(value "AP2125K-3.3TRG1")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
-			(datasheet "https://www.diodes.com/assets/Datasheets/AP2127.pdf")
 			(description "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
 			(fields
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
-					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP2127.pdf")
+					(name "Datasheet")
+				)
 				(field
 					(name "Description") "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
 			)
@@ -3542,12 +3542,12 @@
 				(pin
 					(num "1")
 					(name "3V")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "2")
 					(name "GPIO1")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "3")
@@ -3567,7 +3567,7 @@
 				(pin
 					(num "6")
 					(name "GPIO11")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "7")
@@ -3577,7 +3577,7 @@
 				(pin
 					(num "8")
 					(name "GPIO13")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "9")
@@ -3602,7 +3602,7 @@
 				(pin
 					(num "13")
 					(name "3V")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "14")
@@ -3632,22 +3632,22 @@
 				(pin
 					(num "19")
 					(name "GPIO17")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "20")
 					(name "GPIO18")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "21")
 					(name "GPIO44")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "22")
 					(name "GPIO43")
-					(type "input")
+					(type "passive")
 				)
 				(pin
 					(num "23")
@@ -3886,7 +3886,7 @@
 				(ref "H1")
 				(pin "13")
 				(pinfunction "3V_13")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
@@ -3903,7 +3903,7 @@
 				(ref "H1")
 				(pin "1")
 				(pinfunction "3V_1")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
@@ -4436,7 +4436,7 @@
 				(ref "H1")
 				(pin "2")
 				(pinfunction "GPIO1_2")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
@@ -4522,7 +4522,7 @@
 				(ref "H1")
 				(pin "6")
 				(pinfunction "GPIO11_6")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
@@ -4562,7 +4562,7 @@
 				(ref "H1")
 				(pin "8")
 				(pinfunction "GPIO13_8")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
@@ -4579,7 +4579,7 @@
 				(ref "H1")
 				(pin "19")
 				(pinfunction "GPIO17_19")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
@@ -4596,7 +4596,7 @@
 				(ref "H1")
 				(pin "20")
 				(pinfunction "GPIO18_20")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
@@ -4613,7 +4613,7 @@
 				(ref "H1")
 				(pin "22")
 				(pinfunction "GPIO43_22")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
@@ -4630,7 +4630,7 @@
 				(ref "H1")
 				(pin "21")
 				(pinfunction "GPIO44_21")
-				(pintype "input")
+				(pintype "passive")
 			)
 			(node
 				(ref "S1")
