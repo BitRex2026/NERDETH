@@ -271,7 +271,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.1"
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -702,7 +702,7 @@
         "uuid": "26c68ad1-0a7c-4e73-8144-01efb3a2f52e"
       }
     ],
-    "used_designators": "#FLG1-3",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

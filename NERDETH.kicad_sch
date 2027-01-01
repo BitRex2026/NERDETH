@@ -5,9 +5,9 @@
 	(uuid "26c68ad1-0a7c-4e73-8144-01efb3a2f52e")
 	(paper "A3")
 	(title_block
-		(title "NERDETH rev1.1 - W5500 10/100 Ethernet interposer")
-		(date "2026-12-31")
-		(rev "1.1")
+		(title "NERDETH rev1.0 - W5500 10/100 Ethernet interposer")
+		(date "2027-01-01")
+		(rev "1.0")
 		(company "Bitronics NERDETH - HAT for NerdAxe / NerdQAxe++ / NerdOCTAXE (Gaia)")
 		(comment 1 "4-layer PCB 52 x 40 mm, RJ45 tab top-right.  Sheet: 1/1, flat, 4 blocks.")
 		(comment 2 "Rails: +5V (host) -> L1 -> +5V_REG -> U2 -> +3V3D -> L2 -> +3V3A")
@@ -12722,7 +12722,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/AP2125.pdf"
 			(at 49.53 30.48 0)
 			(hide yes)
 			(show_name no)

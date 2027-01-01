@@ -2,17 +2,17 @@
 	(version "E")
 	(design
 		(source "E:\\NERD\\001-ESP32-SPI\\NERDETH\\NERDETH.kicad_sch")
-		(date "2027-01-01T15:37:51")
+		(date "2027-01-01T16:53:59")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title "NERDETH rev1.1 - W5500 10/100 Ethernet interposer")
+				(title "NERDETH rev1.0 - W5500 10/100 Ethernet interposer")
 				(company "Bitronics NERDETH - HAT for NerdAxe / NerdQAxe++ / NerdOCTAXE (Gaia)")
-				(rev "1.1")
-				(date "2026-12-31")
+				(rev "1.0")
+				(date "2027-01-01")
 				(source "NERDETH.kicad_sch")
 				(comment
 					(number "1")
@@ -2474,13 +2474,13 @@
 			(ref "U1")
 			(value "AP2125K-3.3TRG1")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(datasheet "https://www.diodes.com/datasheet/download/AP2125.pdf")
 			(description "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
 			(fields
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.diodes.com/datasheet/download/AP2125.pdf")
 				(field
 					(name "Description") "300mA low dropout linear regulator, shutdown pin, 2.5V-6V input voltage, 3.3V fixed positive output, SOT-23-5")
 			)
